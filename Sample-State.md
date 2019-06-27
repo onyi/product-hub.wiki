@@ -1,4 +1,5 @@
-`{
+`
+{
   entitites: {
     users: {
       88: {
@@ -32,4 +33,6 @@
     currentUserId: 88
   }
 
-}`
+}
+
+`
