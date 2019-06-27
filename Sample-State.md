@@ -1,3 +1,4 @@
+```
 {
   entitites: {
     users: {
@@ -57,3 +58,5 @@
     currentUserId: 88
   }
 }
+
+```
