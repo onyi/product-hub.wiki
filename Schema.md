@@ -7,8 +7,6 @@ Tables Schema
 
 `User`
 Column Name | Data Type | Details
-
-Markdown | Less | Pretty
 --- | --- | ---
 username | string | not null, indexed, unique
 password_digest | string | not null, indexed, unique
