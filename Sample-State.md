@@ -6,13 +6,15 @@
         id: 88,
         username: "hellothere",
         email: "hello@world.net",
-        productIds: [1,2]
+        productIds: [1,2],
+        upvoteProducts: []
       },
       101: {
         id: 101,
         username: "i_am_groot",
         email: "hello@groot.starlord",
-        productIds: [1,2]
+        productIds: [],
+        upvoteProducts: [1,2]
       }
     },
     products: {
@@ -20,16 +22,16 @@
         titie: "Spotify",
         header: "A must have app to fullfill your music need",
         description: "Product description content should goes here... Not filling up the entire thing",
-        upvote: 123,
         comments: [1]
+        upvotes: 123,
 
       },
       2: {
         titie: "Slack",
         header: "Well, you know what this is already, a creativity tool",
         description: "Product description content should goes here... Not filling up the entire thing",
-        upvote: 666,
         comments: [2,6]
+        upvotes: 666,
       }
     },
     comments: {
@@ -52,11 +54,14 @@
   },
   errors: {
     login: ["Invalid credentials!"],
+    upvoteOwnerPost: ["You cannot upvote your own product post!"],
+    
 
   },
   session: {
     currentUserId: 88
   }
+
 }
 
 ```
