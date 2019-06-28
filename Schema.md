@@ -25,6 +25,7 @@ updated_at | datetime | not null
 title | string | not null
 header | string | not null
 description | text | 
+link | string | not null
 user_id | integer | not null
 created_at | datetime | not null 
 updated_at | datetime | not null 
@@ -43,6 +44,18 @@ created_at | datetime | not null
 updated_at | datetime | not null 
 * index on user_id, product_id
 
+`ProductTags`
+
+| Column Name | Data Type | Details  |
+| :--- |:--- | :--- |
+product_id | integer | not null
+tag_id | integer | not null
+name | string | not null
+created_at | datetime | not null 
+updated_at | datetime | not null 
+* index on product_id, tag_id
+
+
 `ProductUpvotes`
 
 | Column Name | Data Type | Details  |
@@ -53,3 +66,11 @@ created_at | datetime | not null
 updated_at | datetime | not null 
 * index on user_id, product_id
 
+`Tags`
+
+| Column Name | Data Type | Details  |
+| :--- |:--- | :--- |
+name | string | not null
+created_at | datetime | not null 
+updated_at | datetime | not null 
+* index on user_id, product_id
