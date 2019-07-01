@@ -5,16 +5,12 @@
       88: {
         id: 88,
         username: "hellothere",
-        email: "hello@world.net",
-        productIds: [1,2],
-        upvoteProducts: []
+        email: "hello@world.net"
       },
       101: {
         id: 101,
         username: "i_am_groot",
-        email: "hello@groot.starlord",
-        productIds: [],
-        upvoteProducts: [1,2]
+        email: "groot@galaxy.guardian"
       }
     },
     products: {
@@ -22,32 +18,40 @@
         id: 1,
         title: "Spotify",
         header: "A must have app to fullfill your music need",
-        description: "Product description content should goes here... Not filling up the entire thing",
-        comments: [1]
+        description: "Sportify is a music app to allow user stream music without downloading the file. Wide selection of musics available.",
         upvotes: 123,
 
       },
       2: {
-        titie: "Slack",
-        header: "Well, you know what this is already, a creativity tool",
-        description: "Product description content should goes here... Not filling up the entire thing",
-        comments: [2,6]
+        id: 2,
+        title: "Slack",
+        header: "A creativity tool for multiple purposes",
+        description: "Office creativity tool to boost production. A handy real-time chat app to fit the need of various situation.",
         upvotes: 666,
       }
     },
-    ProductComments: {
+    productComments: {
       1: {
-        body: "helloworld",
+        id: 1,
+        body: "hello, world!",
         authorId: 88,
         productId: 1
       },
       2: {
+        id: 2,
         body: "This is a comment",
-        author: 101
+        authorId: 101
       },
+      3: {
+        id: 3,
+        body: "Great product! Great idea! This is an example for replying a reply",
+        authorId: 88,
+        parent_comment_id: 2
+      }, 
       6 : {
+        id: 6,
         body: "This is a sentence, just an example",
-        author: 101
+        authorId: 101
       }
     }
   },
