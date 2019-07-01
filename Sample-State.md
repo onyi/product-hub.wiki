@@ -19,7 +19,8 @@
     },
     products: {
       1: {
-        titie: "Spotify",
+        id: 1,
+        title: "Spotify",
         header: "A must have app to fullfill your music need",
         description: "Product description content should goes here... Not filling up the entire thing",
         comments: [1]
@@ -34,10 +35,11 @@
         upvotes: 666,
       }
     },
-    comments: {
+    ProductComments: {
       1: {
         body: "helloworld",
-        author: 88,
+        authorId: 88,
+        productId: 1
       },
       2: {
         body: "This is a comment",
