@@ -1,1 +1,9 @@
-Welcome to the aA-final-project wiki!
+Project Name: Product Hub
+
+
+[MVPs](https://github.com/onyi/aA-final-project/wiki/MVPs)
+
+[Sample State](https://github.com/onyi/aA-final-project/wiki/Sample-State)
+
+[Schema](https://github.com/onyi/aA-final-project/wiki/Schema)
+
