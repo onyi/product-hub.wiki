@@ -7,3 +7,5 @@ Project Name: Product Hub
 
 [Schema](https://github.com/onyi/aA-final-project/wiki/Schema)
 
+[Frontend Route](https://github.com/onyi/aA-final-project/wiki/Frontend-Route)
+
