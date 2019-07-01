@@ -41,7 +41,7 @@ updated_at | datetime | not null
 user_id | integer | not null
 product_id | integer | not null
 body | string | not null
-parent | integer | 
+parent_comment_id | integer | 
 created_at | datetime | not null 
 updated_at | datetime | not null 
 * index on user_id, product_id
