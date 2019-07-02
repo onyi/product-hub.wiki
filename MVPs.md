@@ -7,23 +7,22 @@ MVPs:
 * Users can sign up, sign in, and sign out
 * Users can use a demo sign in to try the site
 * Users can't use certain features without logging in
-### 3. User Profile (07/05/2019, 2 days)
-* Logged in users can view posts
-* Logged in users can create posts
-* Logged in users can delete posts
-* Logged in users can edit existing posts
-### 4. Post (Product) (07/07/2019, 2 day)
-* Logged in users can 'like' a post
-* Logged in users can 'unlike' a post
-* Like count is displayed for each post
-### 5. Comment Posts (07/09/2019, 2 days)
-* Logged in users can 'comment' on posts
-* Logged in users can 'delete' their comments
-* Comment count is displayed on each post
-* When comments exceed a certain amount, some become hidden
-### 6. Comment Upvotes (07/11/2019, 1 day)
-* Logged in users can 'like' a comment
-* Logged in users can 'unlike' a comment
-* Like count is displayed for each comment
-* Logged in users have a profile that displays all of their posts
-### 8. Production README (07/12/2019, 1 day)
+### 3. User Profile (07/05/2019, 1 days)
+* Logged in users can view user upvote product in profile page
+* Logged in users can update their own profile detail
+### 4. Product (Post) (07/06/2019, 2 day)
+* Logged in users can create new post about a product
+* Logged in users can search and view list of products available
+* Logged in users can give upvote to a post (no downvote), as well as to cancel upvote
+### 5. Product Discussion (07/08/2019, 2 days)
+* Logged in users can add comment in Discussion section on posts
+* Logged in users can 'delete' their discussion post
+  * All sub-discussion will be gone as well
+* Comment count is displayed on each discussion
+* Logged in users can reply to an existing discussion under a Product
+* Logged in users can click on 'upvote' button on a user discussion
+### 6. Discussion Upvote (07/10/2019, 1 day)
+* Logged in users can click on 'upvote' button on a user discussion
+* Logged in users can click on 'upvote' button on a user discussion to undo an upvote
+* Upvote count is displayed for each discussion, including comment replies.
+### 7. Production README (07/11/2019, 1 day)
