@@ -12,16 +12,23 @@
 * `POST /api/session` - sign in 
 * `DELETE /api/session` - sign out
 
-`posts`
-* `POST /api/posts` - Create new post (new product); filter by data/params
-* `PATCH /api/posts/:id` - Modify existing post (must be created by current login user)
-* `GET /api/posts` - Search post (product)
-* `GET /api/posts/:id` - Get post detail
+`products`
+* `POST /api/products` - Create new post (new product); filter by data/params
+* `PATCH /api/products/:id` - Modify existing post (must be created by current login user)
+* `GET /api/products` - Search post (product)
+* `GET /api/products/:id` - Get post detail
 
-`postUpvotes`
-* `POST /api/post/:id/upvotes` - User upvote a post
-* `DELETE /api/post/:id/upvotes` - User undo upvote for a post
+`productUpvotes`
+* `POST /api/product/:id/upvotes` - User upvote a product
+* `DELETE /api/product/:id/upvotes` - User undo upvote for a product
 
-`PostComments`
-* `POST /api/post/:id/upvotes` - User upvote a post
-* `DELETE /api/post/:id/upvotes` - User undo upvote for a post
+
+`productDiscussions`
+* `POST /api/product/:id/discussions` - User create a discussion to a product post
+* `DELETE /api/product/:id/discussions` - User remove a discussion from product post
+
+
+
+`productDiscussionUpvotes`
+* `POST /api/discussion/:id/upvotes` - User upvote a discussion
+* `DELETE /api/discussion/:id/upvotes` - User undo upvote for a discussion
