@@ -8,7 +8,7 @@ MVPs:
 * Users can use a demo sign in to try the site
 * Users can't use certain features without logging in
 ### 3. User Profile (07/05/2019, 1 days)
-* Logged in users can view user upvote product in profile page
+* Logged in users can view user upvoted product in profile page
 * Logged in users can update their own profile detail
 ### 4. Product (Post) (07/06/2019, 2 day)
 * Logged in users can create new post about a product
@@ -25,4 +25,7 @@ MVPs:
 * Logged in users can click on 'upvote' button on a user discussion
 * Logged in users can click on 'upvote' button on a user discussion to undo an upvote
 * Upvote count is displayed for each discussion, including comment replies.
-### 7. Production README (07/11/2019, 1 day)
+### 7. Product Tag (07/11/2019, 1 day)
+* Product publisher could create new tag to identify product
+* Product can be group to certain type based on tag.
+### 8. Production README (07/12/2019, 1 day)
