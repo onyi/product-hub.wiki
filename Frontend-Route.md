@@ -18,20 +18,22 @@
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `/posts`
-  * `PostIndex`
-    * `PostItem`
-* `/posts/:postId`
-  * `PostShow`
-* `/posts/:postId/edit`
-  * `PostEdit`
-* `/posts/:postId/comment`
-  * `PostCommentForm`
+* `/products`
+  * `ProductIndex`
+    * `ProductIndexItem`
+* `/products/:productId`
+  * `ProductShow` show product detail
+  * `ProductForm` Submit new product
+* `/products/:productId/edit`
+  * `ProductForm`
+* `/products/:productId/discussion`
+  * `ProductDiscussionForm`
 * `/users`
   * `UserIndex`
 * `/users/:userId`
   * `ProfileComponent`
-  * `UpvotePostIndex`
-    * `PostItem`
-* `/users/:userId/post`
-  * `PostIndex`
+    * `UserShow`
+  * `UserProductComponent`
+    * `ProductIndex` 
+    * `ProductIndexItem`
+
