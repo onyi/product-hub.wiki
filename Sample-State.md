@@ -1,7 +1,7 @@
 ```javascripts
 
 {
-  entitites: {
+  entities: {
     users: {
       88: {
         id: 88,
@@ -17,6 +17,7 @@
     products: {
       1: {
         id: 1,
+        publisherId: 88,
         title: "Spotify",
         header: "A must have app to fullfill your music need",
         description: "Sportify is a music app to allow user stream music without downloading the file. Wide selection of musics available.",
@@ -24,6 +25,7 @@
       },
       2: {
         id: 2,
+        publisherId: 88,
         title: "Slack",
         header: "Be less busy. Real-time messaging, archiving & search.",
         description: "Slack is a collaboration hub for work, and a office creativity tool to boost production. A handy real-time chat app to fit the need of various situation.",
@@ -97,6 +99,8 @@
     currentUserId: 88
   }
 }
+
+
 
 ```
 
