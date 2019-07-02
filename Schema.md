@@ -23,11 +23,11 @@ Table & Schema
 | Column Name | Data Type | Details  |
 | :--- |:--- | :--- |
 `id` | integer | not null, primary key, indexed, unique
+`publisher_id` | integer | not null, foreign key, indexed
 `title` | string | not null
 `header` | string | not null
 `description` | text | 
 `link` | string | not null
-`publisher_id` | integer | not null
 `created_at` | datetime | not null 
 `updated_at` | datetime | not null 
 
@@ -36,8 +36,8 @@ Table & Schema
 | Column Name | Data Type | Details  |
 | :--- |:--- | :--- |
 `id` | integer | not null, primary key, indexed, unique
-`product_id` | integer | not null
-`tag_id` | integer | not null
+`product_id` | integer | not null, foreign key, indexed
+`tag_id` | integer | not null, foreign key, indexed
 `name` | string | not null
 `created_at` | datetime | not null 
 `updated_at` | datetime | not null 
@@ -48,8 +48,8 @@ Table & Schema
 | Column Name | Data Type | Details  |
 | :--- |:--- | :--- |
 `id` | integer | not null, primary key, indexed, unique
-`user_id` | integer | not null
-`product_id` | integer | not null
+`user_id` | integer | not null, foreign key, indexed
+`product_id` | integer | not null, foreign key, indexed
 `created_at` | datetime | not null 
 `updated_at` | datetime | not null 
 
@@ -68,10 +68,10 @@ Table & Schema
 | Column Name | Data Type | Details  |
 | :--- |:--- | :--- |
 `id` | integer | not null, primary key, indexed, unique
-`user_id` | integer | not null
-`product_id` | integer | not null
+`user_id` | integer | not null, foreign key, indexed
+`product_id` | integer | not null, foreign key, indexed
 `body` | string | not null
-`parent_discussion_id` | integer | 
+`parent_discussion_id` | integer | foreign key, indexed
 `created_at` | datetime | not null 
 `updated_at` | datetime | not null 
 
@@ -80,8 +80,8 @@ Table & Schema
 | Column Name | Data Type | Details  |
 | :--- |:--- | :--- |
 `id` | integer | not null, primary key, indexed, unique
-`user_id` | integer | not null
-`discussion_id` | integer | not null
+`user_id` | integer | not null, foreign key, indexed
+`discussion_id` | integer | not null, foreign key, indexed
 `created_at` | datetime | not null 
 `updated_at` | datetime | not null 
 
@@ -98,3 +98,17 @@ Table & Schema
 `has_many :products` | :id | :product_id | :Product 
 `has_many :upvoted_product` | :id | :user_id | :ProductUpvote
 
+
+## `Products`
+
+| Association | Primary Key | Foreign Key | Class Name |
+| :--- |:--- | :--- | :--- |
+`has_many :upvotes` | :id | :product_id | :ProductUpvote
+`has_many :discussions` | :id | :product_id | :ProductDiscussion
+
+
+## `ProductDiscussions`
+
+| Association | Primary Key | Foreign Key | Class Name |
+| :--- |:--- | :--- | :--- |
+`has_many :subdiscussions` | :id | :parent_discussion_id | :ProductDiscussions
