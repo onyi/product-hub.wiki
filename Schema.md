@@ -12,7 +12,8 @@ Table & Schema
 `password_digest` | string | not null 
 `session_token` | string | not null, indexed, unique 
 `email` | string | not null, unique 
-`heading` | string | 
+`headline` | string | 
+`website` | string | 
 `profile_img` | string | 
 `created_at` | datetime | not null 
 `updated_at` | datetime | not null 
@@ -68,7 +69,7 @@ Table & Schema
 | Column Name | Data Type | Details  |
 | :--- |:--- | :--- |
 `id` | integer | not null, primary key, indexed, unique
-`user_id` | integer | not null, foreign key, indexed
+`author_id` | integer | not null, foreign key, indexed
 `product_id` | integer | not null, foreign key, indexed
 `body` | string | not null
 `parent_discussion_id` | integer | foreign key, indexed
@@ -97,6 +98,7 @@ Table & Schema
 | :--- |:--- | :--- | :--- |
 `has_many :products` | :id | :product_id | :Product 
 `has_many :upvoted_product` | :id | :user_id | :ProductUpvote
+`has_many :product_discussions` | :id | :author_id | :ProductDiscussion
 
 
 ## `Products`
