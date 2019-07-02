@@ -1,4 +1,4 @@
-```javascripts
+```javascripts...
 
 {
   entities: {
@@ -71,7 +71,7 @@
         productId: 1
       }
     },
-    productDiscussions: {
+    productDiscussionUpvotes: {
       1: {
         id: 1,
         productDiscussionId: 1,
@@ -88,12 +88,10 @@
     loading: true/false
   },
   errors: {
-    login: [
-      "Invalid credentials!"
-    ],
-    upvoteOwnerPost: [
-      "You cannot upvote your own product post!"
-    ],
+    login: ["Invalid credentials!"],
+    upvoteOwnerPost: ["You cannot upvote your own product post!"],
+    productDescription: ["Product description cannot be blank!"],
+    productDiscussion: ["Product discussion must have content!"]
   },
   session: {
     currentUserId: 88
