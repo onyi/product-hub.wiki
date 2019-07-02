@@ -1,3 +1,5 @@
+```javascripts
+
 {
   entitites: {
     users: {
@@ -95,4 +97,6 @@
     currentUserId: 88
   }
 }
+
+```
 
