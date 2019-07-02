@@ -105,6 +105,8 @@ Table & Schema
 | :--- |:--- | :--- | :--- |
 `has_many :upvotes` | :id | :product_id | :ProductUpvote
 `has_many :discussions` | :id | :product_id | :ProductDiscussion
+`has_many :product_tags` | :id | :product_id | :ProductTag
+`has_many :tags through product_tags` | :id | :product_id | :Tag
 
 
 ## `ProductDiscussions`
