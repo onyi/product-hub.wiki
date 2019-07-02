@@ -1,4 +1,4 @@
-My aA Final Project would be the Product Hunt Clone (Let me name my clone site "**Product Hub**" for now before I could think of a more innovative name ) 
+My aA Final Project would be the Product Hunt Clone (Let me name my clone site "**Product Hub**" for now before I could think of a more innovative name). The basic function of Product Hub includes: create new user; view user profiles; create new product post; upvote product post; add discussion to product post; search product and users.
 
 MVPs:
 
@@ -12,8 +12,10 @@ MVPs:
 * Logged in users can update their own profile detail
 ### 4. Product (Post) (07/06/2019, 2 day)
 * Logged in users can create new post about a product
+* Logged in users can update their own product post
 * Logged in users can search and view list of products available
-* Logged in users can give upvote to a post (no downvote), as well as to cancel upvote
+* Logged in users can give upvote to a post (no downvote)
+* Logged in users can delete previous upvote record for a product (undo upvote)
 ### 5. Product Discussion (07/08/2019, 2 days)
 * Logged in users can add comment in Discussion section on posts
 * Logged in users can 'delete' their discussion post
