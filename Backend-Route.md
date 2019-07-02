@@ -18,10 +18,10 @@
 * `GET /api/posts` - Search post (product)
 * `GET /api/posts/:id` - Get post detail
 
-'postUpvotes'
+`postUpvotes`
 * `POST /api/post/:id/upvotes` - User upvote a post
 * `DELETE /api/post/:id/upvotes` - User undo upvote for a post
 
-'postComments'
+`PostComments`
 * `POST /api/post/:id/upvotes` - User upvote a post
 * `DELETE /api/post/:id/upvotes` - User undo upvote for a post
