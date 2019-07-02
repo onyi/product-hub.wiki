@@ -4,8 +4,8 @@
   * `App`
     * `NavBar`
     * `Main Component`
-      * `Post`
-        * `Comment`
+      * `Proudct`
+        * `Discussion`
     * `Footer`
 
 
