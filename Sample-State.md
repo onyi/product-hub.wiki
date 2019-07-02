@@ -1,4 +1,3 @@
-```
 {
   entitites: {
     users: {
@@ -19,55 +18,81 @@
         title: "Spotify",
         header: "A must have app to fullfill your music need",
         description: "Sportify is a music app to allow user stream music without downloading the file. Wide selection of musics available.",
-        upvotes: 123,
-
+        upvotes: 100,
       },
       2: {
         id: 2,
         title: "Slack",
-        header: "A creativity tool for multiple purposes",
-        description: "Office creativity tool to boost production. A handy real-time chat app to fit the need of various situation.",
-        upvotes: 666,
+        header: "Be less busy. Real-time messaging, archiving & search.",
+        description: "Slack is a collaboration hub for work, and a office creativity tool to boost production. A handy real-time chat app to fit the need of various situation.",
+        upvotes: 6,
       }
     },
-    productComments: {
+    productUpvotes: {
       1: {
         id: 1,
-        body: "hello, world!",
-        authorId: 88,
+        userId: 101,
         productId: 1
       },
       2: {
         id: 2,
+        userId: 101
+      }
+    },
+    productDiscussions: {
+      1: {
+        id: 1,
+        body: "hello, world!",
+        authorId: 88,
+        productId: 1,
+        upvotes: 50
+      },
+      2: {
+        id: 2,
         body: "This is a comment",
-        authorId: 101
+        authorId: 101,
+        productId: 1
       },
       3: {
         id: 3,
         body: "Great product! Great idea! This is an example for replying a reply",
         authorId: 88,
-        parent_comment_id: 2
-      }, 
+        parentCommentId: 2,
+        productId: 1
+      },
       6 : {
         id: 6,
         body: "This is a sentence, just an example",
         authorId: 101
+        productId: 1
       }
+    },
+    productDiscussions: {
+      1: {
+        id: 1,
+        productDiscussionId: 1,
+        userId: 101
+      },
+      2: {
+        id: 2,
+        productDiscussionId: 2,
+        userId: 88
+      },
     }
   },
   ui: {
     loading: true/false
   },
   errors: {
-    login: ["Invalid credentials!"],
-    upvoteOwnerPost: ["You cannot upvote your own product post!"],
-    
-
+    login: [
+      "Invalid credentials!"
+    ],
+    upvoteOwnerPost: [
+      "You cannot upvote your own product post!"
+    ],
   },
   session: {
     currentUserId: 88
   }
-
 }
 
-```
