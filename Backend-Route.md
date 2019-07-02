@@ -7,6 +7,7 @@
 ### `users`
 * `GET /api/users` - Search by username
 * `POST /api/users` - Create new user (sign up)
+* `PATCH /api/users/:id` - Update current user profile
 
 ### `session`
 * `POST /api/session` - Create new session (sign in)
