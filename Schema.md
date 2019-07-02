@@ -96,7 +96,7 @@ Table & Schema
 
 | Association | Primary Key | Foreign Key | Class Name |
 | :--- |:--- | :--- | :--- |
-`has_many :products` | :id | :product_id | :Product 
+`has_many :products` | :id | :publisher_id | :Product 
 `has_many :upvoted_product` | :id | :user_id | :ProductUpvote
 `has_many :product_discussions` | :id | :author_id | :ProductDiscussion
 
