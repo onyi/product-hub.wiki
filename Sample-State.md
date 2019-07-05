@@ -88,7 +88,8 @@
     loading: true/false
   },
   errors: {
-    login: ["Invalid credentials!"],
+    session: ["Invalid credentials!"],
+    user: [],
     upvoteOwnerPost: ["You cannot upvote your own product post!"],
     productDescription: ["Product description cannot be blank!"],
     productDiscussion: ["Product discussion must have content!"]
