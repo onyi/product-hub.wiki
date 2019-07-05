@@ -29,6 +29,7 @@ Table & Schema
 `header` | string | not null
 `description` | text | 
 `link` | string | not null
+`header_img` | string | 
 `created_at` | datetime | not null 
 `updated_at` | datetime | not null 
 
