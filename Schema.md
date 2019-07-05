@@ -26,7 +26,7 @@ Table & Schema
 `id` | integer | not null, primary key, indexed, unique
 `publisher_id` | integer | not null, foreign key, indexed
 `title` | string | not null
-`header` | string | not null
+`header` | string | 
 `description` | text | 
 `link` | string | not null
 `header_img` | string | 
