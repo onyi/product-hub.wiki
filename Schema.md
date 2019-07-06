@@ -33,6 +33,17 @@ Table & Schema
 `created_at` | datetime | not null 
 `updated_at` | datetime | not null 
 
+## `ProductImages`
+
+| Column Name | Data Type | Details |
+| :--- |:--- | :--- |
+`id` | integer | not null, primary key, indexed, unique
+`product_id` | integer | not null, foreign key, indexed
+`product_img` | string | not null
+`created_at` | datetime | not null 
+`updated_at` | datetime | not null 
+
+
 ## `ProductTags`
 
 | Column Name | Data Type | Details  |
