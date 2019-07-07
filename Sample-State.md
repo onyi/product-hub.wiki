@@ -85,7 +85,14 @@
     }
   },
   ui: {
-    loading: true/false
+    loading: {
+      product: {
+        indexLoading: true/false
+      }
+    }
+  },
+  notification: {
+    56: "User has been updated successfully!"
   },
   errors: {
     session: ["Invalid credentials!"],
