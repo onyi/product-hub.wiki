@@ -6,12 +6,14 @@
       88: {
         id: 88,
         username: "hellothere",
-        email: "hello@world.net"
+        email: "hello@world.net",
+        upvoted_products: [2]
       },
       101: {
         id: 101,
         username: "i_am_groot",
-        email: "groot@galaxy.guardian"
+        email: "groot@galaxy.guardian",
+        upvoted_products: [1]
       }
     },
     products: {
