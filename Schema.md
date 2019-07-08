@@ -56,7 +56,7 @@ Table & Schema
 `updated_at` | datetime | not null 
 
 
-## `ProductUpvotes`
+## `ProductVotes`
 
 | Column Name | Data Type | Details  |
 | :--- |:--- | :--- |
@@ -88,7 +88,7 @@ Table & Schema
 `created_at` | datetime | not null 
 `updated_at` | datetime | not null 
 
-## `ProductDiscussionUpvotes`
+## `ProductDiscussionVotes`
 
 | Column Name | Data Type | Details  |
 | :--- |:--- | :--- |
@@ -117,7 +117,7 @@ Table & Schema
 
 | Association | Primary Key | Foreign Key | Class Name |
 | :--- |:--- | :--- | :--- |
-`has_many :upvotes` | :id | :product_id | :ProductUpvote
+`has_many :upvotes` | :id | :product_id | :ProductVote
 `has_many :discussions` | :id | :product_id | :ProductDiscussion
 `has_many :product_tags` | :id | :product_id | :ProductTag
 `has_many :tags through product_tags` | :id | :product_id | :Tag
@@ -128,3 +128,4 @@ Table & Schema
 | Association | Primary Key | Foreign Key | Class Name |
 | :--- |:--- | :--- | :--- |
 `has_many :subdiscussions` | :id | :parent_discussion_id | :ProductDiscussions
+`has_many :upvotes` | :id | :discussion_id | :ProductDiscussionVotes
