@@ -33,7 +33,7 @@ Table & Schema
 `created_at` | datetime | not null 
 `updated_at` | datetime | not null 
 
-## `ProductImages`
+## `Product_Images`
 
 | Column Name | Data Type | Details |
 | :--- |:--- | :--- |
@@ -44,7 +44,7 @@ Table & Schema
 `updated_at` | datetime | not null 
 
 
-## `ProductTags`
+## `Product_Tags`
 
 | Column Name | Data Type | Details  |
 | :--- |:--- | :--- |
@@ -56,7 +56,7 @@ Table & Schema
 `updated_at` | datetime | not null 
 
 
-## `ProductVotes`
+## `Product_Votes`
 
 | Column Name | Data Type | Details  |
 | :--- |:--- | :--- |
@@ -76,7 +76,7 @@ Table & Schema
 `updated_at` | datetime | not null 
 
 
-## `ProductDiscussions`
+## `Product_Discussions`
 
 | Column Name | Data Type | Details  |
 | :--- |:--- | :--- |
@@ -88,7 +88,7 @@ Table & Schema
 `created_at` | datetime | not null 
 `updated_at` | datetime | not null 
 
-## `ProductDiscussionVotes`
+## `Product_Discussion_Votes`
 
 | Column Name | Data Type | Details  |
 | :--- |:--- | :--- |
@@ -109,7 +109,7 @@ Table & Schema
 | Association | Primary Key | Foreign Key | Class Name |
 | :--- |:--- | :--- | :--- |
 `has_many :products` | :id | :publisher_id | :Product 
-`has_many :upvoted_product` | :id | :user_id | :ProductUpvote
+`has_many :upvoted_products` | :id | :user_id | :ProductUpvote
 `has_many :product_discussions` | :id | :author_id | :ProductDiscussion
 
 
@@ -118,12 +118,13 @@ Table & Schema
 | Association | Primary Key | Foreign Key | Class Name |
 | :--- |:--- | :--- | :--- |
 `has_many :upvotes` | :id | :product_id | :ProductVote
+`has_many :upvoters through upvotes` | :id | :product_id | :User
 `has_many :discussions` | :id | :product_id | :ProductDiscussion
 `has_many :product_tags` | :id | :product_id | :ProductTag
 `has_many :tags through product_tags` | :id | :product_id | :Tag
 
 
-## `ProductDiscussions`
+## `Product_Discussions`
 
 | Association | Primary Key | Foreign Key | Class Name |
 | :--- |:--- | :--- | :--- |
