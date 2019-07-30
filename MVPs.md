@@ -13,7 +13,6 @@ MVPs:
 ### 4. Product (Post) (07/06/2019, 2 day)
 * Logged in users can create new post about a product
 * Logged in users can update their own product post
-* Logged in users can search and view list of products available
 * Logged in users can give upvote to a post (no downvote)
 * Logged in users can delete previous upvote record for a product (undo upvote)
 ### 5. Product Discussion (07/08/2019, 2 days)
@@ -22,7 +21,6 @@ MVPs:
   * All sub-discussion will be gone as well
 * Comment count is displayed on each discussion
 * Logged in users can reply to an existing discussion under a Product
-* Logged in users can click on 'upvote' button on a user discussion
 ### 6. Discussion Upvote (07/10/2019, 1 day)
 * Logged in users can click on 'upvote' button on a user discussion
 * Logged in users can click on 'upvote' button on a user discussion to undo an upvote
